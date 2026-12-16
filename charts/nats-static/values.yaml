@@ -1,5 +1,6 @@
 image:
-  repository: ghcr.io/josh/nats-static
+  # No image is published. Build one from the Dockerfile and push it to your own registry.
+  repository: nats-static
   tag: ""
   pullPolicy: IfNotPresent
 
