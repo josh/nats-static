@@ -41,7 +41,7 @@ func setupMultipart(t *testing.T, idleTTL time.Duration) (*nats.Conn, nats.Objec
 
 func parseKV(s string) map[string]string {
 	m := map[string]string{}
-	for _, f := range strings.Fields(s) {
+	for f := range strings.FieldsSeq(s) {
 		if k, v, ok := strings.Cut(f, "="); ok {
 			m[k] = v
 		}

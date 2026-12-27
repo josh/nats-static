@@ -223,7 +223,7 @@ func etagMatches(ifNoneMatch, etag string) bool {
 	if etag == "" {
 		return false
 	}
-	for _, c := range strings.Split(ifNoneMatch, ",") {
+	for c := range strings.SplitSeq(ifNoneMatch, ",") {
 		if strings.TrimPrefix(strings.TrimSpace(c), "W/") == etag {
 			return true
 		}
